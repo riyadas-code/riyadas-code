@@ -7,7 +7,7 @@ BCA student with a growing interest in technology and programming. I enjoy learn
 QuizTrek
 An interactive quiz platform designed to make learning more engaging, featuring dynamic quiz experiences and AI-powered functionality.
 
-Tech: HTML • CSS • JavaScript • Bootstrap • PHP • Gemini API
+Tech: HTML • CSS • JavaScript • Bootstrap • PHP • MySQL  • Gemini API
 
 🌱 Currently Learning
 
