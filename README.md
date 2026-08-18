@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Riya 👋
 
-<!--
-**riyadas-code/riyadas-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA student exploring technology, learning through code, and turning ideas into meaningful projects.
 
-Here are some ideas to get you started:
+🚀 Featured Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+QuizTrek
+An interactive quiz platform designed to make learning more engaging, featuring dynamic quiz experiences and AI-powered functionality.
+
+Tech: HTML • CSS • JavaScript • Bootstrap • PHP • Gemini API
+
+🌱 Currently Learning
+
+Python • C • SQL • Web Technologies
+
+📫 Connect With Me
+
+"LinkedIn" (https://www.linkedin.com/in/riya-das-827b2142a?utm_source=share_via&utm_content=profile&utm_medium=member_android)
