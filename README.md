@@ -1,6 +1,6 @@
 Hi, I'm Riya 👋
 
-BCA student exploring technology, learning through code, and turning ideas into meaningful projects.
+BCA student with a growing interest in technology and programming. I enjoy learning through hands-on practice and exploring how ideas can be turned into practical solutions.
 
 🚀 Featured Project
 
